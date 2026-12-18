@@ -1,9 +1,12 @@
-# Reading the composite experiment data
+# Reading the two datasets
 
-[Trial records](results/raw_trials.csv) · [Per-set summaries](results/summary.csv) · [Comparison](comparison/comparison.csv)
+[Overview](README.md) · [Prime trials](prime/results/raw_trials.csv) · [Composite trials](composite/results/raw_trials.csv) · [Comparison](comparison/README.md)
 
-Each trial corresponds to a single generated key. Use `set_id` and `trial` together
-to locate a row. A row with the same identifiers in the prime sample uses a different key.
+Each row in `raw_trials.csv` describes one generated key. Within either run,
+`set_id` and `trial` together identify a row. The same pair of identifiers in
+the other run refers to a different key. Compare the runs by parameter set.
+In the [comparison table](comparison/comparison.csv), `prime_` and `composite_`
+identify the source of each statistic.
 
 ## Parameters and sampling
 
@@ -12,6 +15,12 @@ to locate a row. A row with the same identifiers in the prime sample uses a diff
 | `set_id`, `trial` | Parameter set 1 through 24 and trial 0 through 99 |
 | `n`, `t`, `b`, `beta`, `G` | Key length in coordinates, plaintext weight, interval parameters and modulus bit length |
 | `Cp`, `Cg` | Bounds on endpoint and modulus cofactors |
+| `public_sha256` | SHA-256 of the public integer vector serialized with Python's default `json.dumps` |
+
+## Additional sampling fields in the composite run
+
+| Columns | Meaning |
+| --- | --- |
 | `coordinate_draws` | Total integer draws, including the accepted coordinates |
 | `rejected_prime`, `rejected_shared_factor` | Prime draws and composite draws rejected for a shared factor. Their sum plus `n` equals `coordinate_draws` |
 | `modulus_draws`, `shift_draws` | Attempts including the accepted modulus and shift |
@@ -19,7 +28,6 @@ to locate a row. A row with the same identifiers in the prime sample uses a diff
 | `has_even` | Number of even coordinates, either zero or one |
 | `even_lo`, `even_hi` | Whether the coordinate at the minimum or maximum public entry is even |
 | `even_endpoint_in_half_range` | An even endpoint has a half-value within the permitted interval |
-| `public_sha256` | SHA-256 of the public integer vector serialized with Python's default `json.dumps` |
 
 ## Timing
 
@@ -58,8 +66,26 @@ The three stages can sum to slightly less than the total due to loop and timer o
 | `caps_cover_truth` | All three true cofactors lie within the specified bounds |
 
 JSON summaries include frequency tables keyed by observed values. An unavailable
-measurement is blank in the trial CSV. In the summaries, `extra_pair_trials` counts
+measurement is blank in the trial CSV. In the composite summaries, `extra_pair_trials` counts
 keys with multiple endpoint pairs. The fields `no_candidate`, `wrong_unique` and
 `ambiguous` count empty outputs, incorrect singletons and multiple outputs.
-`unmatched_covered` counts missed original keys when all ratios were exact and the
+In the composite data, `unmatched_covered` counts missed original keys when all ratios were exact and the
 bounds covered the true cofactors.
+
+
+## Summary files
+
+Both `results/` folders have the same five core files.
+
+| File | Contents |
+| --- | --- |
+| `raw_trials.csv` | One row per key, 2,400 rows per sample |
+| `summary.csv` | Counts, timings and search statistics for 24 parameter sets |
+| `summary.json` | The same parameter sets with additional distributions |
+| `aggregate.json` | Statistics pooled over the 2,400 trials |
+| `metadata.json` | Seeds, timing scope, platform, parameters, timestamps and source hashes |
+
+In the summaries, `truth_in_candidates`, `unique_exact`, `ratios_exact` and
+`caps_cover_truth` count trials. `total_ratios` counts individual ratios.
+The [prime sample files](prime/results/) named `public_set_01.json` through
+`public_set_24.json` contain public data from the first trial of each set.

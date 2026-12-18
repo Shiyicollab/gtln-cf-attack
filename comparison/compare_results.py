@@ -7,7 +7,9 @@ import math
 from pathlib import Path
 from statistics import mean, median
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
+PRIME = ROOT / 'prime'
+COMPOSITE = ROOT / 'composite'
 PARAM = ('set_id', 'n', 't', 'b', 'beta', 'G')
 INTS = ('trials', 'truth_in_candidates', 'unique_exact', 'no_candidate', 'wrong_unique',
         'ambiguous', 'total_ratios', 'ratios_exact', 'caps_cover_truth')
@@ -91,8 +93,9 @@ def read_run(folder, composite):
         for name in ['coordinate_draws','rejected_prime','rejected_shared_factor','modulus_draws',
                      'shift_draws','even_lo','even_hi','has_even','even_endpoint_in_half_range']:
             assert sum(int(r[name]) for r in rows) == agg[name]
-        for name, digest in meta['source_hashes'].items():
-            assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest() == digest, name
+    source = COMPOSITE if composite else PRIME
+    for name, digest in meta['source_hashes'].items():
+        assert hashlib.sha256((source / name).read_bytes()).hexdigest() == digest, name
     return meta, rows, by_set, agg, pairs
 
 
@@ -103,7 +106,7 @@ def compare(folder, reference, output):
     cm, cr, cs, ca, nchecks = read_run(folder, True)
     assert pm['source_hashes']['cf_attack.py'] == cm['source_hashes']['cf_attack.py']
     assert set(r['public_sha256'] for r in pr).isdisjoint(r['public_sha256'] for r in cr)
-    archived = ROOT/'results'
+    archived = COMPOSITE / 'results'
     matched_archive = None
     if folder.resolve() != archived.resolve() and (archived/'metadata.json').is_file():
         am = read_json(archived/'metadata.json')
@@ -153,8 +156,11 @@ def compare(folder, reference, output):
 
 if __name__ == '__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--run',type=Path,default=ROOT/'results')
-    parser.add_argument('--reference',type=Path,default=ROOT.parent/'results')
-    parser.add_argument('--out',type=Path,default=ROOT/'comparison')
+    parser.add_argument('--composite', '--run', dest='run', type=Path, default=COMPOSITE / 'results',
+                        help='Composite results directory (default: composite/results)')
+    parser.add_argument('--prime', '--reference', dest='reference', type=Path, default=PRIME / 'results',
+                        help='Prime results directory (default: prime/results)')
+    parser.add_argument('--out', type=Path, default=ROOT / 'comparison_check',
+                        help='Output directory (default: comparison_check)')
     args=parser.parse_args()
     compare(args.run,args.reference,args.out)

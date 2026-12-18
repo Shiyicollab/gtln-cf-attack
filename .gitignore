@@ -3,5 +3,8 @@ __pycache__/
 .venv/
 venv/
 quick_run/
+rerun/
 results_rerun/
+comparison_check/
+comparison_rerun/
 recovered.json

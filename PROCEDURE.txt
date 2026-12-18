@@ -1,0 +1,41 @@
+GTLN continued-fraction recovery procedure
+
+This description applies to both archived implementations of Algorithm 1.
+See README.md for the experimental settings and commands.
+
+The attack takes the public-key integers t_1,...,t_n and the parameters b,
+beta, Cp, and Cg. It searches for pairwise coprime private integers in the
+interval [2^b, 2^(b+beta)), together with a modulus g and a shift u.
+Candidate integers may be composite. The attack performs no primality
+testing or integer factorization, and it receives neither the original
+private key nor the plaintext-weight parameter t.
+Cp and Cg are explicit search caps. The program never increases them
+automatically.
+
+1. Find the smallest and largest public-key entries, giving the two endpoint
+   indices l and h and the difference D. Check zD > 4Q^2+1, where z=2^b,
+   P=2^(b+beta), and Q=2P^3. Return no candidates if this check fails.
+2. For every non-endpoint coordinate, approximate (t_i-t_l)/D by a reduced
+   fraction N_i/M_i and verify the error condition using integer arithmetic.
+   Compute gcd(M_i-N_i) and gcd(N_i) over these coordinates.
+3. Try cofactors of these two gcds within the range allowed by the coordinate
+   interval and Cp. Keep a quotient only if division is exact and the quotient
+   lies in [z,P). Primality is not required. Enumerate endpoint candidate pairs
+   and require the two endpoint integers to be coprime.
+4. Reconstruct the remaining coordinates using the U_i/V_i formula in the
+   paper. Check that the denominator is positive, division is exact, and the
+   resulting coordinate lies in the required interval. Check pairwise
+   coprimality of the complete vector by maintaining the product T of earlier
+   coordinates. Each new coordinate p must satisfy gcd(p,T)=1 before T is
+   updated. Distinct integers that are not coprime fail this check.
+5. Compute g0 as the gcd of the n-1 expressions anchored at the first
+   coordinate. Enumerate divisors c of g0 satisfying
+   1 <= c <= min(Cg, floor(g0/(max(t_i)+1))) and set g=g0/c.
+   Recover u using one modular inverse, then check every public-key equation.
+   Return all candidates that pass these checks.
+
+The output may contain no candidate, one candidate, or multiple candidates.
+The program does not stop at the first candidate, and a candidate matching
+the public equations is not automatically identified as the original key.
+Inclusion of the original private key is guaranteed when the ratio-separation
+condition holds and all three true cofactors lie within their respective caps.

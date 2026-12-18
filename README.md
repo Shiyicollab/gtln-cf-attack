@@ -1,98 +1,77 @@
-# GTLN Key Recovery via Continued Fractions
+# GTLN key recovery via continued fractions
 
-Python implementation of a continued-fraction key-recovery attack on the
-Gomez-Torrecillas--Lobillo--Navarro (GTLN) cryptosystem.
+How does the same recovery algorithm perform when the private coordinates are
+distinct primes or pairwise coprime composite integers? Both experiments cover the
+24 parameter sets recommended in the original GTLN paper, with 100 keys per set
+and fixed bounds `Cp = Cg = 2`. In all **4,800 trials**, the algorithm returned
+the original private key as its only candidate.
 
-The attack supports **pairwise coprime private integers**. It does not require
-the private integers to be prime and performs no primality tests. The supplied
-experiments generate prime private coordinates for the **24 parameter sets
-recommended in the original cryptosystem paper**.
+[Compare all 24 parameter sets](comparison/README.md) · [Pooled results](comparison/overall.csv) · [Column definitions](RESULT_COLUMNS.md)
 
-## Requirements
+| Private coordinates | Unique recoveries | Mean (ms) | Median (ms) | 95th percentile (ms) | Records |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Distinct primes](prime/) | 2,400 / 2,400 | 14.283 | 8.611 | 34.800 | [Summary](prime/results/summary.csv) · [Trials](prime/results/raw_trials.csv) |
+| [Pairwise coprime composites](composite/) | 2,400 / 2,400 | 16.919 | 8.666 | 43.149 | [Summary](composite/results/summary.csv) · [Trials](composite/results/raw_trials.csv) |
 
-- Python 3.10 or later; Python 3.12 is recommended for reproducing the experiments.
-- Python standard library only. No additional packages are required.
+The two runs used different samples and were timed separately on the same computer.
+The observed timing difference cannot be attributed to coordinate type alone.
+The results describe these samples. They do not establish a universal success
+probability or a bound on the cofactors of arbitrary keys.
 
-Download this repository using **Code > Download ZIP**, extract it, and open
-a terminal in the directory containing `benchmark.py`.
-On Windows, `py -3` may be used in place of `python` in the commands below.
+## Repository layout
 
-## Quick start
+- [prime/](prime/) and [composite/](composite/) each contain the original `benchmark.py`,
+  `key_generation.py`, `cf_attack.py` and `results/` for that run. The two copies of
+  `cf_attack.py` are byte-for-byte identical. Keeping each copy beside its driver
+  preserves the source hashes recorded at the time of measurement.
+- [comparison/](comparison/) brings the runs together by parameter set. It contains
+  [the full table](comparison/comparison.csv), [validation results](comparison/validation.json)
+  and [the comparison script](comparison/compare_results.py).
+- [SHA256SUMS.txt](SHA256SUMS.txt) covers both experiments, the comparison and
+  documentation. All paths are relative to the repository root.
 
-Run two trials for each of three representative parameter sets:
+## Check the published results
+
+Download the full repository and open a terminal in its root directory.
+Use Python 3.10 or newer with the standard library and assertions enabled.
+On Windows, `py -3` can replace `python`.
 
 ```bash
-python benchmark.py --sets 1,17,24 --trials 2 --Cp 2 --Cg 2 --seed 20261012 --out quick_run
+python comparison/compare_results.py
 ```
 
-Run the complete experiment: 24 parameter sets, 100 keys per set:
+This checks the archived source hashes, the trial records and the per-set and
+pooled statistics. It writes four files to `comparison_check/` and leaves the
+archived data in place. No keys are generated during this check.
+
+## Reproduce both experiments
+
+The original runs used 64-bit CPython 3.12.14 on Windows 11 with an Intel Core
+i7-14700. Use fresh output directories. Both commands run all 24 sets.
 
 ```bash
-python benchmark.py --trials 100 --Cp 2 --Cg 2 --seed 20261012 --out results_rerun
+python prime/benchmark.py --sets all --trials 100 --Cp 2 --Cg 2 --seed 20261012 --out rerun/prime
+python composite/benchmark.py --sets all --trials 100 --Cp 2 --Cg 2 --seed 20261212 --out rerun/composite
+python comparison/compare_results.py --prime rerun/prime --composite rerun/composite --out rerun/comparison
 ```
 
-Use a fresh output directory for each run. The program refuses to overwrite
-an existing experiment. `--sets` accepts comma-separated set numbers from
-1 to 24, or `all`. `--trials` specifies the number of keys per set.
+For a short check of either experiment, see the [prime guide](prime/README.md)
+or the [composite guide](composite/README.md). The comparison requires two
+complete 24-by-100 runs. Fixed seeds support reproducibility of the samples.
+Timings vary with the machine and its load.
 
-## Recover a key from public data only
+## What the measurements cover
 
-```bash
-python attack_public.py results/public_set_01.json --Cp 2 --Cg 2 --out recovered.json
-```
+Both experiments use the same implementation of [Algorithm 1](PROCEDURE.txt).
+The timed procedure
+receives the public vector, `b`, `beta`, `Cp` and `Cg`. It checks coprimality and
+uses no primality test. It receives neither the original key nor the sampling
+method. The timer includes input checks, continued fractions, candidate search
+and verification of the public equations. It excludes key generation, comparison
+with the original key and file operations.
 
-Input JSON contains `b`, `beta`, and `public`. Public-key integers are stored
-as decimal strings to avoid loss of precision in other JSON readers.
-The output contains the recovery status and all candidate private keys;
-large output integers are also represented as decimal strings.
-
-## Files
-
-| File | Purpose |
-| --- | --- |
-| `cf_attack.py` | Continued-fraction attack, bounded candidate search, coprimality and public-equation checks |
-| `key_generation.py` | The 24 recommended parameter sets and reproducible prime-based key generation |
-| `benchmark.py` | Runs the experiments and checks recovery after the attack timer stops |
-| `attack_public.py` | Recovers candidates from a public-key JSON file |
-| [USAGE.txt](USAGE.txt) | Detailed usage instructions and an explanation of the algorithm |
-| `RESULTS.txt` | Summary and per-parameter results of the supplied experiment |
-| `RESULT_COLUMNS.txt` | Explanation of result columns |
-| `results/` | Raw trials, summaries, environment metadata and example public keys |
-| `SHA256SUMS.txt` | Checksums of the accompanying files |
-
-## Included experimental results
-
-The supplied experiment used `Cp = Cg = 2`, seed `20261012`, and 100 trials
-per parameter set, for a total of **2,400 trials**. Every trial returned
-exactly one candidate, equal to the original private key.
-
-The mean complete attack time was **14.283 ms** on an Intel Core i7-14700
-running Windows 11 and CPython 3.12.14. Attack timing includes public-input
-checks, continued fractions, candidate enumeration, coprimality checks,
-modulus search, and public-equation verification. It excludes key generation,
-ground-truth evaluation and file I/O.
-
-The raw data are in `results/raw_trials.csv`; per-set summaries are in
-`results/summary.csv` and `results/summary.json`. Runtime depends on hardware
-and system load. A fixed seed and the same Python version reproduce the
-public-key samples and mathematical results, not identical timings.
-
-## Recovery conditions and experimental scope
-
-The attacker receives the public key, `b`, `beta`, `Cp` and `Cg`. It does not
-receive the original private key or the plaintext-weight parameter `t`.
-The search caps are fixed: the algorithm does not increase them automatically.
-
-The algorithm returns every candidate passing its public checks within the
-chosen caps. There may be no candidate, one candidate, or multiple candidates.
-Inclusion of the original private key requires the separation condition
-and the three true cofactors to lie within their corresponding bounds.
-
-All supplied benchmark keys use prime private coordinates. No recovery
-experiment on composite private coordinates is included. These experiments
-do not establish a cofactor distribution for arbitrary composite keys or
-empirically verify a failure probability as small as 2^-80.
-
-The prime-generation backend is restricted to `b + beta <= 78`; all 24
-recommended parameter sets satisfy this restriction. The public-key attack
-has no restriction arising from this primality backend.
+The evaluator records whether the original key appears among the candidates
+and whether it is the sole candidate. It also checks the recovered ratios and
+measures the three cofactors. All three were one in every recorded trial.
+In [15 composite trials](comparison/README.md#endpoint-pairs), reconstruction
+eliminated a second endpoint pair before the modulus search.
