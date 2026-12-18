@@ -1,0 +1,82 @@
+{
+  "trials": 2400,
+  "unique_exact": 2400,
+  "truth_in_candidates": 2400,
+  "no_candidate": 0,
+  "ambiguous": 0,
+  "wrong_unique": 0,
+  "ratios_exact": 2400,
+  "total_ratios": 392700,
+  "caps_cover_truth": 2400,
+  "unmatched_covered": 0,
+  "generated_keys_valid": 2400,
+  "total_coordinates": 397500,
+  "coordinate_draws": 4793432,
+  "rejected_prime": 134809,
+  "rejected_shared_factor": 4261123,
+  "modulus_draws": 24268,
+  "shift_draws": 2400,
+  "has_even": 2400,
+  "even_lo": 13,
+  "even_hi": 17,
+  "even_endpoint_in_half_range": 15,
+  "extra_pair_trials": 15,
+  "total_endpoint_pairs": 2415,
+  "total_modulus_scans": 2400,
+  "total_public_validations": 2400,
+  "endpoint_pairs": {
+    "1": 2385,
+    "2": 15
+  },
+  "candidate_count": {
+    "1": 2400
+  },
+  "status": {
+    "unique": 2400
+  },
+  "mean_s": 0.016918772754142993,
+  "median_s": 0.008665900095365942,
+  "p95_s": 0.04314887510845435,
+  "max_s": 0.07454319996759295,
+  "cf_mean_s": 0.01555654962741149,
+  "endpoint_mean_s": 0.0008127544579717021,
+  "modulus_mean_s": 0.0005462402905686758,
+  "keygen_mean_s": 0.014032775498732613,
+  "endpoint_scans_max": 4,
+  "endpoint_pairs_max": 2,
+  "modulus_scans_max": 1,
+  "f_lo": {
+    "1": 2400
+  },
+  "f_hi": {
+    "1": 2400
+  },
+  "c": {
+    "1": 2400
+  },
+  "endpoint_scans": {
+    "2": 1500,
+    "3": 10,
+    "4": 890
+  },
+  "modulus_scans": {
+    "1": 2400
+  },
+  "true_Fg": {
+    "1": 2400
+  },
+  "endpoint_candidates_lo": {
+    "1": 2392,
+    "2": 8
+  },
+  "endpoint_candidates_hi": {
+    "1": 2393,
+    "2": 7
+  },
+  "integer_vectors": {
+    "1": 2400
+  },
+  "endpoint_gcd_rejections": 0,
+  "reconstruction_rejections": 15,
+  "coprimality_rejections": 0
+}

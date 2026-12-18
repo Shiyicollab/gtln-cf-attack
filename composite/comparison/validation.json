@@ -1,0 +1,21 @@
+{
+  "trials_checked": 4800,
+  "composite_pair_checks": 39897500,
+  "distinct_public_hashes": 4800,
+  "same_recovery_module_sha256": "dfeb7fa5ea95e43b49d273982a470376d79d8d53e6ad8e5b204b8a54a3601846",
+  "sample_dates": [
+    "2026-10-12",
+    "2026-12-12"
+  ],
+  "seeds": [
+    20261012,
+    20261212
+  ],
+  "even_endpoint_trials": 30,
+  "composite_extra_pair_trials": 15,
+  "at_least_50_ms": 38,
+  "at_least_50_ms_and_extra_pair": 0,
+  "matches_archived_non_timing_data": null,
+  "all_24_groups_checked": true,
+  "subgroup_and_overall_timings_checked": true
+}

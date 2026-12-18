@@ -1,0 +1,3 @@
+﻿sample,trials,truth_in_candidates,unique_exact,no_candidate,wrong_unique,ambiguous,total_ratios,ratios_exact,caps_cover_truth,mean_ms,median_ms,p95_ms,max_ms,keygen_mean_ms
+prime,2400,2400,2400,0,0,0,392700,2400,2400,14.283457,8.610550,34.800385,42.589900,14.664192
+composite,2400,2400,2400,0,0,0,392700,2400,2400,16.918773,8.665900,43.148875,74.543200,14.032775

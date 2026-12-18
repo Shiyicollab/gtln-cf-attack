@@ -1,0 +1,2008 @@
+[
+  {
+    "set_id": 1,
+    "n": 85,
+    "t": 22,
+    "b": 60,
+    "beta": 1,
+    "G": 2695,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 8300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 8500,
+    "coordinate_draws": 79202,
+    "rejected_prime": 1875,
+    "rejected_shared_factor": 68827,
+    "modulus_draws": 776,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.005624166987836361,
+    "median_s": 0.005559899960644543,
+    "p95_s": 0.006087559997104107,
+    "max_s": 0.007116100052371621,
+    "cf_mean_s": 0.005186206994112581,
+    "endpoint_mean_s": 0.00025452399160712957,
+    "modulus_mean_s": 0.00018107398645952343,
+    "keygen_mean_s": 0.0041784580098465085,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 2,
+    "n": 90,
+    "t": 23,
+    "b": 60,
+    "beta": 1,
+    "G": 2817,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 8800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 9000,
+    "coordinate_draws": 82733,
+    "rejected_prime": 1943,
+    "rejected_shared_factor": 71790,
+    "modulus_draws": 930,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 1,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.006203818018548191,
+    "median_s": 0.006141899968497455,
+    "p95_s": 0.006547510088421404,
+    "max_s": 0.007653499953448772,
+    "cf_mean_s": 0.005724149013403803,
+    "endpoint_mean_s": 0.000278653996065259,
+    "modulus_mean_s": 0.00019826199859380723,
+    "keygen_mean_s": 0.004501450001262128,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 3,
+    "n": 90,
+    "t": 26,
+    "b": 50,
+    "beta": 15,
+    "G": 3383,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 8800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 9000,
+    "coordinate_draws": 81657,
+    "rejected_prime": 1827,
+    "rejected_shared_factor": 70830,
+    "modulus_draws": 836,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 3,
+    "even_hi": 3,
+    "even_endpoint_in_half_range": 6,
+    "extra_pair_trials": 6,
+    "total_endpoint_pairs": 106,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 94,
+      "2": 6
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.007217859020456672,
+    "median_s": 0.007171550067141652,
+    "p95_s": 0.007678869972005486,
+    "max_s": 0.00928420014679432,
+    "cf_mean_s": 0.006680855005979538,
+    "endpoint_mean_s": 0.0002993939910084009,
+    "modulus_mean_s": 0.0002350390050560236,
+    "keygen_mean_s": 0.004731222984846681,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 2,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 97,
+      "2": 3
+    },
+    "endpoint_candidates_hi": {
+      "1": 97,
+      "2": 3
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 6,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 4,
+    "n": 95,
+    "t": 22,
+    "b": 70,
+    "beta": 1,
+    "G": 3135,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 9300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 9500,
+    "coordinate_draws": 87062,
+    "rejected_prime": 1831,
+    "rejected_shared_factor": 75731,
+    "modulus_draws": 950,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.007962839973624796,
+    "median_s": 0.007903649937361479,
+    "p95_s": 0.008448835124727338,
+    "max_s": 0.008987999986857176,
+    "cf_mean_s": 0.007375967991538346,
+    "endpoint_mean_s": 0.00034824201138690115,
+    "modulus_mean_s": 0.00023591798963025213,
+    "keygen_mean_s": 0.00536119299242273,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 5,
+    "n": 95,
+    "t": 25,
+    "b": 55,
+    "beta": 1,
+    "G": 2811,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 9300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 9500,
+    "coordinate_draws": 91824,
+    "rejected_prime": 2427,
+    "rejected_shared_factor": 79897,
+    "modulus_draws": 995,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 2,
+    "even_hi": 3,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.005874423012137413,
+    "median_s": 0.005837250035256147,
+    "p95_s": 0.006171024951618165,
+    "max_s": 0.0068373000249266624,
+    "cf_mean_s": 0.005444119991734624,
+    "endpoint_mean_s": 0.00024657600792124865,
+    "modulus_mean_s": 0.00018154901219531893,
+    "keygen_mean_s": 0.004301736000925303,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 6,
+    "n": 100,
+    "t": 20,
+    "b": 50,
+    "beta": 1,
+    "G": 2051,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 9800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 10000,
+    "coordinate_draws": 101271,
+    "rejected_prime": 2981,
+    "rejected_shared_factor": 88290,
+    "modulus_draws": 913,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 2,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.0047846499900333584,
+    "median_s": 0.004734199843369424,
+    "p95_s": 0.005114139942452312,
+    "max_s": 0.006228900048881769,
+    "cf_mean_s": 0.004395380006171763,
+    "endpoint_mean_s": 0.0002334799850359559,
+    "modulus_mean_s": 0.00015356397721916437,
+    "keygen_mean_s": 0.004358704998157919,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 7,
+    "n": 100,
+    "t": 25,
+    "b": 55,
+    "beta": 1,
+    "G": 2811,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 9800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 10000,
+    "coordinate_draws": 98467,
+    "rejected_prime": 2527,
+    "rejected_shared_factor": 85940,
+    "modulus_draws": 940,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 1,
+    "even_hi": 1,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.0062548370007425545,
+    "median_s": 0.006232250016182661,
+    "p95_s": 0.006594620132818818,
+    "max_s": 0.007751999888569117,
+    "cf_mean_s": 0.005791930016130209,
+    "endpoint_mean_s": 0.00026773200603201984,
+    "modulus_mean_s": 0.00019274700665846466,
+    "keygen_mean_s": 0.004571133013814688,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 8,
+    "n": 110,
+    "t": 25,
+    "b": 60,
+    "beta": 1,
+    "G": 3061,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 10800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 11000,
+    "coordinate_draws": 106954,
+    "rejected_prime": 2613,
+    "rejected_shared_factor": 93341,
+    "modulus_draws": 950,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.008006544022355228,
+    "median_s": 0.007958599948324263,
+    "p95_s": 0.008538985135965049,
+    "max_s": 0.00947619997896254,
+    "cf_mean_s": 0.007358560017310083,
+    "endpoint_mean_s": 0.00038419298361986877,
+    "modulus_mean_s": 0.0002610930101945996,
+    "keygen_mean_s": 0.00607434100471437,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 9,
+    "n": 110,
+    "t": 30,
+    "b": 40,
+    "beta": 20,
+    "G": 3603,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 10800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 11000,
+    "coordinate_draws": 107581,
+    "rejected_prime": 2615,
+    "rejected_shared_factor": 93966,
+    "modulus_draws": 941,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.008692482002079487,
+    "median_s": 0.00844220002181828,
+    "p95_s": 0.008888974995352326,
+    "max_s": 0.02596929995343089,
+    "cf_mean_s": 0.008049920990597457,
+    "endpoint_mean_s": 0.0003574739978648722,
+    "modulus_mean_s": 0.00028256798163056373,
+    "keygen_mean_s": 0.005462663010694087,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 10,
+    "n": 125,
+    "t": 20,
+    "b": 60,
+    "beta": 1,
+    "G": 2451,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 12300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 12500,
+    "coordinate_draws": 127722,
+    "rejected_prime": 3025,
+    "rejected_shared_factor": 112197,
+    "modulus_draws": 1055,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.007795975999906659,
+    "median_s": 0.007761850138194859,
+    "p95_s": 0.00819861500058323,
+    "max_s": 0.0089136001188308,
+    "cf_mean_s": 0.007132929998915643,
+    "endpoint_mean_s": 0.00042235999600961807,
+    "modulus_mean_s": 0.000238134004175663,
+    "keygen_mean_s": 0.0070748010114766655,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 11,
+    "n": 125,
+    "t": 25,
+    "b": 40,
+    "beta": 1,
+    "G": 2061,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 12300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 12500,
+    "coordinate_draws": 149734,
+    "rejected_prime": 5325,
+    "rejected_shared_factor": 131909,
+    "modulus_draws": 1074,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.004956011017784476,
+    "median_s": 0.004934800090268254,
+    "p95_s": 0.005182269983924926,
+    "max_s": 0.005363800097256899,
+    "cf_mean_s": 0.004507951999548823,
+    "endpoint_mean_s": 0.0002751800161786377,
+    "modulus_mean_s": 0.00017056300304830075,
+    "keygen_mean_s": 0.005824124987702817,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 12,
+    "n": 150,
+    "t": 20,
+    "b": 40,
+    "beta": 5,
+    "G": 1803,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 14800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 15000,
+    "coordinate_draws": 187107,
+    "rejected_prime": 6139,
+    "rejected_shared_factor": 165968,
+    "modulus_draws": 1046,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.00612771701766178,
+    "median_s": 0.0057452000910416245,
+    "p95_s": 0.0076173649285919956,
+    "max_s": 0.009007399901747704,
+    "cf_mean_s": 0.0055061010085046295,
+    "endpoint_mean_s": 0.0004186859959736466,
+    "modulus_mean_s": 0.0001999340020120144,
+    "keygen_mean_s": 0.008388722992967813,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "3": 2,
+      "4": 98
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 13,
+    "n": 150,
+    "t": 30,
+    "b": 30,
+    "beta": 20,
+    "G": 3003,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 14800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 15000,
+    "coordinate_draws": 175356,
+    "rejected_prime": 5101,
+    "rejected_shared_factor": 155255,
+    "modulus_draws": 1161,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 1,
+    "even_endpoint_in_half_range": 1,
+    "extra_pair_trials": 1,
+    "total_endpoint_pairs": 101,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 99,
+      "2": 1
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.008846975010819734,
+    "median_s": 0.00883994996547699,
+    "p95_s": 0.009200985089410096,
+    "max_s": 0.009641499957069755,
+    "cf_mean_s": 0.008090998011175543,
+    "endpoint_mean_s": 0.00045751299941912296,
+    "modulus_mean_s": 0.0002956309914588928,
+    "keygen_mean_s": 0.008068070991430431,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 2,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 99,
+      "2": 1
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 1,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 14,
+    "n": 150,
+    "t": 30,
+    "b": 50,
+    "beta": 1,
+    "G": 3071,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 14800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 15000,
+    "coordinate_draws": 172820,
+    "rejected_prime": 5045,
+    "rejected_shared_factor": 152775,
+    "modulus_draws": 973,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 1,
+    "even_hi": 3,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.009310859004035592,
+    "median_s": 0.009298900025896728,
+    "p95_s": 0.009580729948356747,
+    "max_s": 0.010056099854409695,
+    "cf_mean_s": 0.008521196993533521,
+    "endpoint_mean_s": 0.00047923800302669407,
+    "modulus_mean_s": 0.0003072319948114455,
+    "keygen_mean_s": 0.008384372983127832,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 15,
+    "n": 175,
+    "t": 30,
+    "b": 45,
+    "beta": 1,
+    "G": 2771,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 17300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 17500,
+    "coordinate_draws": 217480,
+    "rejected_prime": 7027,
+    "rejected_shared_factor": 192953,
+    "modulus_draws": 1038,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 1,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.009289304001722485,
+    "median_s": 0.009237549966201186,
+    "p95_s": 0.009622245037462562,
+    "max_s": 0.01155970012769103,
+    "cf_mean_s": 0.008445277998689563,
+    "endpoint_mean_s": 0.0005332809966057539,
+    "modulus_mean_s": 0.00030816201586276293,
+    "keygen_mean_s": 0.010238449000753462,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 16,
+    "n": 175,
+    "t": 40,
+    "b": 30,
+    "beta": 20,
+    "G": 4003,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 17300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 17500,
+    "coordinate_draws": 209056,
+    "rejected_prime": 6111,
+    "rejected_shared_factor": 185445,
+    "modulus_draws": 1166,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 2,
+    "even_hi": 3,
+    "even_endpoint_in_half_range": 5,
+    "extra_pair_trials": 5,
+    "total_endpoint_pairs": 105,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 95,
+      "2": 5
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.014016568008810282,
+    "median_s": 0.014023049967363477,
+    "p95_s": 0.01451514003565535,
+    "max_s": 0.015440700110048056,
+    "cf_mean_s": 0.012922488001640886,
+    "endpoint_mean_s": 0.0006120680156163871,
+    "modulus_mean_s": 0.00047925099497660997,
+    "keygen_mean_s": 0.010751102997455747,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 2,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 98,
+      "2": 2
+    },
+    "endpoint_candidates_hi": {
+      "1": 97,
+      "2": 3
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 5,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 17,
+    "n": 200,
+    "t": 40,
+    "b": 70,
+    "beta": 1,
+    "G": 5693,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 19800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 20000,
+    "coordinate_draws": 220994,
+    "rejected_prime": 4631,
+    "rejected_shared_factor": 196363,
+    "modulus_draws": 861,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.03337817801162601,
+    "median_s": 0.029280100017786026,
+    "p95_s": 0.047133194794878354,
+    "max_s": 0.0629553000908345,
+    "cf_mean_s": 0.031012670006603002,
+    "endpoint_mean_s": 0.0014217639924027025,
+    "modulus_mean_s": 0.0009395020175725222,
+    "keygen_mean_s": 0.021198160983622073,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 18,
+    "n": 200,
+    "t": 50,
+    "b": 45,
+    "beta": 10,
+    "G": 5503,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 19800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 20000,
+    "coordinate_draws": 241337,
+    "rejected_prime": 6527,
+    "rejected_shared_factor": 214810,
+    "modulus_draws": 912,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.022624978993553667,
+    "median_s": 0.022092999890446663,
+    "p95_s": 0.025262075127102428,
+    "max_s": 0.0363601001445204,
+    "cf_mean_s": 0.02093521200120449,
+    "endpoint_mean_s": 0.0009537839912809431,
+    "modulus_mean_s": 0.0007322780112735927,
+    "keygen_mean_s": 0.014902673007454723,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 19,
+    "n": 225,
+    "t": 45,
+    "b": 45,
+    "beta": 5,
+    "G": 4505,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 22300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 22500,
+    "coordinate_draws": 296159,
+    "rejected_prime": 8855,
+    "rejected_shared_factor": 264804,
+    "modulus_draws": 1026,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 2,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 2,
+    "extra_pair_trials": 2,
+    "total_endpoint_pairs": 102,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 98,
+      "2": 2
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.0276494390075095,
+    "median_s": 0.029568250058218837,
+    "p95_s": 0.03387786501552909,
+    "max_s": 0.05534510011784732,
+    "cf_mean_s": 0.025448387004435063,
+    "endpoint_mean_s": 0.0012921510310843587,
+    "modulus_mean_s": 0.0009046029881574214,
+    "keygen_mean_s": 0.024294804986566304,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 2,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "3": 8,
+      "4": 92
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 98,
+      "2": 2
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 2,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 20,
+    "n": 225,
+    "t": 55,
+    "b": 40,
+    "beta": 10,
+    "G": 5503,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 22300,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 22500,
+    "coordinate_draws": 291896,
+    "rejected_prime": 8630,
+    "rejected_shared_factor": 260766,
+    "modulus_draws": 1086,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.036984844987746325,
+    "median_s": 0.03520699986256659,
+    "p95_s": 0.04777261010603979,
+    "max_s": 0.05642680008895695,
+    "cf_mean_s": 0.03397593199275434,
+    "endpoint_mean_s": 0.0017362339817918837,
+    "modulus_mean_s": 0.0012678630044683813,
+    "keygen_mean_s": 0.03008786701830104,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 21,
+    "n": 250,
+    "t": 60,
+    "b": 50,
+    "beta": 1,
+    "G": 6133,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 24800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 25000,
+    "coordinate_draws": 326947,
+    "rejected_prime": 9213,
+    "rejected_shared_factor": 292734,
+    "modulus_draws": 1122,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.045110865014139565,
+    "median_s": 0.042802900075912476,
+    "p95_s": 0.058058544993400574,
+    "max_s": 0.06457000016234815,
+    "cf_mean_s": 0.04173529800958931,
+    "endpoint_mean_s": 0.0019548900122754276,
+    "modulus_mean_s": 0.0014152160054072738,
+    "keygen_mean_s": 0.035192930984776466,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 22,
+    "n": 250,
+    "t": 55,
+    "b": 30,
+    "beta": 20,
+    "G": 5503,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 24800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 25000,
+    "coordinate_draws": 332332,
+    "rejected_prime": 9911,
+    "rejected_shared_factor": 297421,
+    "modulus_draws": 1242,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 1,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 1,
+    "extra_pair_trials": 1,
+    "total_endpoint_pairs": 101,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 99,
+      "2": 1
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.04126022399868816,
+    "median_s": 0.03845540003385395,
+    "p95_s": 0.0575029699364677,
+    "max_s": 0.07454319996759295,
+    "cf_mean_s": 0.03790113801602274,
+    "endpoint_mean_s": 0.001986305988393724,
+    "modulus_mean_s": 0.0013679589959792794,
+    "keygen_mean_s": 0.03470462900353596,
+    "endpoint_scans_max": 4,
+    "endpoint_pairs_max": 2,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "4": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 99,
+      "2": 1
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 1,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 23,
+    "n": 300,
+    "t": 60,
+    "b": 50,
+    "beta": 1,
+    "G": 6133,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 29800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 30000,
+    "coordinate_draws": 415205,
+    "rejected_prime": 11818,
+    "rejected_shared_factor": 373387,
+    "modulus_draws": 1187,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.036403386001475156,
+    "median_s": 0.034923050086945295,
+    "p95_s": 0.04959020998794585,
+    "max_s": 0.055945200147107244,
+    "cf_mean_s": 0.033426835995633154,
+    "endpoint_mean_s": 0.0017556659877300262,
+    "modulus_mean_s": 0.0012166579836048186,
+    "keygen_mean_s": 0.029798830011859536,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  },
+  {
+    "set_id": 24,
+    "n": 400,
+    "t": 50,
+    "b": 50,
+    "beta": 1,
+    "G": 5113,
+    "trials": 100,
+    "unique_exact": 100,
+    "truth_in_candidates": 100,
+    "no_candidate": 0,
+    "ambiguous": 0,
+    "wrong_unique": 0,
+    "ratios_exact": 100,
+    "total_ratios": 39800,
+    "caps_cover_truth": 100,
+    "unmatched_covered": 0,
+    "generated_keys_valid": 100,
+    "total_coordinates": 40000,
+    "coordinate_draws": 592536,
+    "rejected_prime": 16812,
+    "rejected_shared_factor": 535724,
+    "modulus_draws": 1088,
+    "shift_draws": 100,
+    "has_even": 100,
+    "even_lo": 0,
+    "even_hi": 0,
+    "even_endpoint_in_half_range": 0,
+    "extra_pair_trials": 0,
+    "total_endpoint_pairs": 100,
+    "total_modulus_scans": 100,
+    "total_public_validations": 100,
+    "endpoint_pairs": {
+      "1": 100
+    },
+    "candidate_count": {
+      "1": 100
+    },
+    "status": {
+      "unique": 100
+    },
+    "mean_s": 0.041673599996138365,
+    "median_s": 0.041015150025486946,
+    "p95_s": 0.04610441497061401,
+    "max_s": 0.05370340007357299,
+    "cf_mean_s": 0.037787683992646634,
+    "endpoint_mean_s": 0.002536717012990266,
+    "modulus_mean_s": 0.001344966993201524,
+    "keygen_mean_s": 0.04433616899186745,
+    "endpoint_scans_max": 2,
+    "endpoint_pairs_max": 1,
+    "modulus_scans_max": 1,
+    "f_lo": {
+      "1": 100
+    },
+    "f_hi": {
+      "1": 100
+    },
+    "c": {
+      "1": 100
+    },
+    "endpoint_scans": {
+      "2": 100
+    },
+    "modulus_scans": {
+      "1": 100
+    },
+    "true_Fg": {
+      "1": 100
+    },
+    "endpoint_candidates_lo": {
+      "1": 100
+    },
+    "endpoint_candidates_hi": {
+      "1": 100
+    },
+    "integer_vectors": {
+      "1": 100
+    },
+    "endpoint_gcd_rejections": 0,
+    "reconstruction_rejections": 0,
+    "coprimality_rejections": 0
+  }
+]
